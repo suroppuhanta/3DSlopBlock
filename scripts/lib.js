@@ -7,11 +7,17 @@ const SITES = {
   mmf: ["myminifactory.com"],
   cults: ["cults3d.com"],
   ks: ["kickstarter.com"],
-  ig: ["instagram.com"]
+  ig: ["instagram.com"],
+  patreon: ["patreon.com"]
 };
 // Instagram profile URLs have no /users/ part, so these first path segments are not profiles.
 const IG_RESERVED = new Set(["p", "reel", "reels", "explore", "accounts", "direct", "stories", "tv", "about",
   "legal", "developer", "web", "challenge", "emails", "press", "privacy", "directory", "nametag", "oauth", "session"]);
+// Patreon creator pages are patreon.com/<name>, patreon.com/c/<name> or patreon.com/cw/<name>.
+// Anything else in the first path segment (posts, join, login, ...) is not a profile.
+const PATREON_RESERVED = new Set(["posts", "home", "login", "signup", "join", "explore", "search", "pledges", "settings",
+  "apps", "policy", "legal", "about", "membership", "product", "checkout", "messages", "notifications", "collection",
+  "user", "api", "oauth2", "become-a-patron", "bepatron", "portal", "download", "pricing", "creators", "support"]);
 const LEVELS = ["sloplist", "warnlist", "fraudlist"];
 // Older names, still read from existing records and converted the next time a record is written.
 const LEGACY_LEVELS = { traitorlist: "fraudlist", switchlist: "fraudlist", userlist: "sloplist" };
@@ -105,6 +111,10 @@ function parseProfileUrl(raw) {
   if (site === "ig") {
     m = u.pathname.match(/^\/([^\/?#]+)/);
     if (m && IG_RESERVED.has(m[1].toLowerCase())) m = null;
+  } else if (site === "patreon") {
+    m = u.pathname.match(/^\/(?:cw?\/)?([^\/?#]+)/i);
+    if (m && !/^\/cw?\//i.test(u.pathname) && PATREON_RESERVED.has(m[1].toLowerCase())) m = null;
+    if (m && /^cw?$/i.test(m[1])) m = null;
   } else {
     m = u.pathname.match(/\/(?:users|profile)\/([^\/?#]+)/i);
   }
