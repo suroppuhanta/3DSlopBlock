@@ -1,0 +1,48 @@
+name: Add or remove a creator
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: What to do
+        type: choice
+        options: [sloplist, warnlist, fraudlist, remove]
+        default: sloplist
+      profiles:
+        description: Profile URLs, separated by spaces
+        required: true
+      evidence:
+        description: Evidence links, separated by spaces (not needed for remove)
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: lists-write
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Update lists
+        env:
+          ACTION: ${{ inputs.action }}
+          PROFILES: ${{ inputs.profiles }}
+          EVIDENCE: ${{ inputs.evidence }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # lists.json is generated, so if the branch moved while we worked we never merge:
+          # we reset to the newest commit and apply the change again.
+          for i in 1 2 3; do
+            node scripts/apply.js || exit 1
+            git add creators lists.json
+            git diff --cached --quiet && exit 0
+            git commit -m "Update lists (manual run)"
+            git push && exit 0
+            git fetch origin
+            git reset --hard "origin/${GITHUB_REF_NAME}"
+          done
+          exit 1

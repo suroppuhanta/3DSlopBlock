@@ -1,0 +1,119 @@
+const fs = require("fs");
+const path = require("path");
+
+const ROOT = path.join(__dirname, "..");
+const DIR = path.join(ROOT, "creators");
+const SITES = {
+  mmf: ["myminifactory.com"],
+  cults: ["cults3d.com"],
+  ks: ["kickstarter.com"],
+  ig: ["instagram.com"]
+};
+// Instagram profile URLs have no /users/ part, so these first path segments are not profiles.
+const IG_RESERVED = new Set(["p", "reel", "reels", "explore", "accounts", "direct", "stories", "tv", "about",
+  "legal", "developer", "web", "challenge", "emails", "press", "privacy", "directory", "nametag", "oauth", "session"]);
+const LEVELS = ["sloplist", "warnlist", "fraudlist"];
+// Older names, still read from existing records and converted the next time a record is written.
+const LEGACY_LEVELS = { traitorlist: "fraudlist", switchlist: "fraudlist", userlist: "sloplist" };
+const HANDLE_RE = /^[A-Za-z0-9._-]{1,100}$/;
+
+const key = a => a.site + ":" + a.handle.toLowerCase();
+
+function readAll() {
+  fs.mkdirSync(DIR, { recursive: true });
+  return fs.readdirSync(DIR)
+    .filter(f => f.endsWith(".json"))
+    .sort()
+    .map(file => {
+      try {
+        const rec = JSON.parse(fs.readFileSync(path.join(DIR, file), "utf8"));
+        if (LEGACY_LEVELS[rec.level]) rec.level = LEGACY_LEVELS[rec.level];
+        return { file, rec };
+      } catch (e) {
+        throw new Error(`${file}: not valid JSON (${e.message})`);
+      }
+    });
+}
+
+function validate(items) {
+  const errors = [];
+  const seen = new Map();
+  for (const { file, rec } of items) {
+    if (rec.id !== file.replace(/\.json$/, "")) errors.push(`${file}: "id" must match the file name`);
+    if (!LEVELS.includes(rec.level)) errors.push(`${file}: "level" must be one of ${LEVELS.join(", ")}`);
+    for (const f of ["name", "since", "note"]) {
+      if (rec[f] !== undefined && typeof rec[f] !== "string") errors.push(`${file}: "${f}" must be text`);
+    }
+    if (rec.source !== undefined && !["sheet", "manual"].includes(rec.source)) errors.push(`${file}: "source" must be sheet or manual`);
+    if (rec.history !== undefined && !Array.isArray(rec.history)) errors.push(`${file}: "history" must be a list`);
+    if (!Array.isArray(rec.accounts) || !rec.accounts.length) {
+      errors.push(`${file}: needs at least one account`);
+      continue;
+    }
+    for (const a of rec.accounts) {
+      if (!a || !SITES[a.site]) { errors.push(`${file}: unknown site "${a && a.site}"`); continue; }
+      if (!HANDLE_RE.test(a.handle || "")) { errors.push(`${file}: bad handle "${a.handle}"`); continue; }
+      if (a.verified !== undefined && typeof a.verified !== "boolean") { errors.push(`${file}: "verified" must be true or false`); continue; }
+      const k = key(a);
+      if (seen.has(k) && seen.get(k) !== file) errors.push(`${k} is in both ${seen.get(k)} and ${file}`);
+      seen.set(k, file);
+    }
+  }
+  return errors;
+}
+
+const sortKeys = o => Object.fromEntries(Object.entries(o).sort(([x], [y]) => (x < y ? -1 : x > y ? 1 : 0)));
+const siteOrder = a => Object.keys(SITES).indexOf(a.site);
+
+// Reads every creator file, validates, and writes lists.json. Throws if anything is wrong,
+// so a bad record can never replace the last good lists.json.
+// Only verified accounts are listed (an account without "verified" counts as verified).
+function build() {
+  const items = readAll();
+  const errors = validate(items);
+  if (errors.length) throw new Error(errors.join("\n"));
+  const out = { version: 2 };
+  for (const l of LEVELS) out[l] = [];
+  const creators = {};
+  const index = {};
+  for (const { rec } of items) {
+    const listed = rec.accounts.filter(a => a.verified !== false);
+    if (!listed.length) continue;
+    for (const a of listed) { out[rec.level].push(key(a)); index[key(a)] = rec.id; }
+    const c = {
+      name: rec.name || rec.id,
+      accounts: [...listed].sort((x, y) => siteOrder(x) - siteOrder(y) || (x.handle.toLowerCase() < y.handle.toLowerCase() ? -1 : 1)).map(key)
+    };
+    if (rec.since) c.since = rec.since;
+    creators[rec.id] = c;
+  }
+  for (const l of LEVELS) out[l] = [...new Set(out[l])].sort();
+  out.creators = sortKeys(creators);
+  out.index = sortKeys(index);
+  fs.writeFileSync(path.join(ROOT, "lists.json"), JSON.stringify(out, null, 2) + "\n");
+  return out;
+}
+
+function parseProfileUrl(raw) {
+  let u;
+  try { u = new URL(String(raw).trim()); } catch (e) { return null; }
+  if (!/^https?:$/.test(u.protocol)) return null;
+  const host = u.hostname.toLowerCase().replace(/^www\./, "");
+  const site = Object.keys(SITES).find(s => SITES[s].some(d => host === d || host.endsWith("." + d)));
+  if (!site) return null;
+  let m;
+  if (site === "ig") {
+    m = u.pathname.match(/^\/([^\/?#]+)/);
+    if (m && IG_RESERVED.has(m[1].toLowerCase())) m = null;
+  } else {
+    m = u.pathname.match(/\/(?:users|profile)\/([^\/?#]+)/i);
+  }
+  if (!m) return null;
+  let handle;
+  try { handle = decodeURIComponent(m[1]); } catch (e) { return null; }
+  handle = handle.replace(/^@/, "");
+  if (!HANDLE_RE.test(handle)) return null;
+  return { site, handle: handle.toLowerCase() };
+}
+
+module.exports = { ROOT, DIR, SITES, LEVELS, LEGACY_LEVELS, HANDLE_RE, key, readAll, validate, build, parseProfileUrl };

@@ -1,0 +1,42 @@
+name: Sync from Google Sheet
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Allow a large number of deletions (only tick this if you really removed many rows)
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: lists-write
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Sync creators from the sheet
+        env:
+          SHEET_CSV_URL: ${{ secrets.SHEET_CSV_URL }}
+          FORCE: ${{ inputs.force && '1' || '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # lists.json is generated, so if the branch moved while we worked we never merge:
+          # we reset to the newest commit and sync again.
+          for i in 1 2 3; do
+            node scripts/sync.js || exit 1
+            git add creators lists.json
+            git diff --cached --quiet && exit 0
+            git commit -F sync-summary.txt
+            git push && exit 0
+            git fetch origin
+            git reset --hard "origin/${GITHUB_REF_NAME}"
+          done
+          exit 1

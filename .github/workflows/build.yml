@@ -1,0 +1,38 @@
+name: Validate and build lists
+on:
+  push:
+    branches: [main, master]
+    paths: ["creators/**"]
+  pull_request:
+    paths: ["creators/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lists-write
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate records and build lists.json
+        run: node scripts/build.js
+      - name: Commit lists.json
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git add lists.json
+            git diff --cached --quiet && exit 0
+            git commit -m "Rebuild lists.json"
+            git push && exit 0
+            git fetch origin
+            git reset --hard "origin/${GITHUB_REF_NAME}"
+            node scripts/build.js || exit 1
+          done
+          exit 1
