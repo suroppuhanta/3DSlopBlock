@@ -1,0 +1,26 @@
+{
+  "id": "brokenswordminiatures",
+  "name": "BROKENSWORDMINIATURES",
+  "level": "warnlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "brokenswordminiatures",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "el_big_manu",
+      "verified": true
+    }
+  ],
+  "evidence": [],
+  "added": "2026-12-04",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-04",
+      "level": "warnlist"
+    }
+  ]
+}

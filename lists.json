@@ -1,19 +1,48 @@
 {
   "version": 2,
-  "sloplist": [],
-  "warnlist": [],
+  "sloplist": [
+    "mmf:zap-games"
+  ],
+  "warnlist": [
+    "ig:el_big_manu",
+    "mmf:brokenswordminiatures"
+  ],
   "fraudlist": [
+    "mmf:davalegames",
     "mmf:rnestudio"
   ],
   "creators": {
+    "brokenswordminiatures": {
+      "name": "BROKENSWORDMINIATURES",
+      "accounts": [
+        "mmf:brokenswordminiatures",
+        "ig:el_big_manu"
+      ]
+    },
+    "davale-games": {
+      "name": "Davale Games",
+      "accounts": [
+        "mmf:davalegames"
+      ]
+    },
     "rn-estudio": {
       "name": "RN Estudio",
       "accounts": [
         "mmf:rnestudio"
       ]
+    },
+    "zap-games": {
+      "name": "ZAP Games",
+      "accounts": [
+        "mmf:zap-games"
+      ]
     }
   },
   "index": {
-    "mmf:rnestudio": "rn-estudio"
+    "ig:el_big_manu": "brokenswordminiatures",
+    "mmf:brokenswordminiatures": "brokenswordminiatures",
+    "mmf:davalegames": "davale-games",
+    "mmf:rnestudio": "rn-estudio",
+    "mmf:zap-games": "zap-games"
   }
 }
