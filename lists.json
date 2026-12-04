@@ -1,6 +1,7 @@
 {
   "version": 2,
   "sloplist": [
+    "mmf:armageddonminis",
     "mmf:zap-games"
   ],
   "warnlist": [
@@ -12,6 +13,12 @@
     "mmf:rnestudio"
   ],
   "creators": {
+    "armageddon-minis": {
+      "name": "Armageddon Minis",
+      "accounts": [
+        "mmf:armageddonminis"
+      ]
+    },
     "brokenswordminiatures": {
       "name": "BROKENSWORDMINIATURES",
       "accounts": [
@@ -40,6 +47,7 @@
   },
   "index": {
     "ig:el_big_manu": "brokenswordminiatures",
+    "mmf:armageddonminis": "armageddon-minis",
     "mmf:brokenswordminiatures": "brokenswordminiatures",
     "mmf:davalegames": "davale-games",
     "mmf:rnestudio": "rn-estudio",

@@ -1,0 +1,21 @@
+{
+  "id": "armageddon-minis",
+  "name": "Armageddon Minis",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "armageddonminis",
+      "verified": true
+    }
+  ],
+  "evidence": [],
+  "added": "2026-12-04",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-04",
+      "level": "sloplist"
+    }
+  ]
+}
