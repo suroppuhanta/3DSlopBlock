@@ -1,0 +1,21 @@
+{
+  "id": "rn-estudio",
+  "name": "RN Estudio",
+  "level": "fraudlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "rnestudio",
+      "verified": true
+    }
+  ],
+  "evidence": [],
+  "added": "2026-12-04",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-04",
+      "level": "fraudlist"
+    }
+  ]
+}

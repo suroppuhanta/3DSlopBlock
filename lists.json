@@ -2,7 +2,18 @@
   "version": 2,
   "sloplist": [],
   "warnlist": [],
-  "fraudlist": [],
-  "creators": {},
-  "index": {}
+  "fraudlist": [
+    "mmf:rnestudio"
+  ],
+  "creators": {
+    "rn-estudio": {
+      "name": "RN Estudio",
+      "accounts": [
+        "mmf:rnestudio"
+      ]
+    }
+  },
+  "index": {
+    "mmf:rnestudio": "rn-estudio"
+  }
 }
