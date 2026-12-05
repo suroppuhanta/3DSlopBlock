@@ -1,0 +1,32 @@
+name: Keepalive
+# GitHub pauses scheduled workflows in a public repo after about 60 days without repo activity.
+# The hourly sync only commits when the sheet changed, so a quiet spell could switch it off.
+# This makes one tiny commit if the newest commit is older than 45 days.
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lists-write
+  cancel-in-progress: false
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Commit if the repo has been quiet for 45 days
+        run: |
+          last=$(git log -1 --format=%ct)
+          now=$(date +%s)
+          if [ $((now - last)) -lt $((45 * 24 * 3600)) ]; then
+            echo "Recent activity, nothing to do."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          date -u +%F > .keepalive
+          git add .keepalive
+          git commit -m "Keepalive: stop GitHub pausing the scheduled sync"
+          git push

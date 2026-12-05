@@ -1,12 +1,14 @@
 // Syncs creator records from the Google Sheet (published as CSV), then rebuilds lists.json.
 //
 // Sheet columns (header row, any order, extra columns ignored):
-//   name, level, mmf, cults, ks, ig, since, evidence, note, id
+//   name, level, mmf, cults, ks, ig, since, id
 // - level: sloplist | warnlist | fraudlist. An empty level means "not listed" (a draft row).
 // - site columns: one or more handles or profile URLs separated by spaces or commas.
 //   Put ? in front of an alias that is NOT confirmed (kept in the repo, never listed or shown).
 // - rows whose name starts with # are ignored.
 // - id is optional and only used to name a NEW record; existing records are matched by their accounts.
+// - "evidence" and "note" columns are never read. This repo is public, so anything synced from the
+//   sheet ends up public. Keep evidence in the form responses tab only.
 //
 // The sync only deletes records it created itself (source "sheet"), and refuses to run if the sheet
 // looks broken or would delete a lot (set FORCE=1 to allow that).
@@ -17,8 +19,6 @@ const lib = require("./lib");
 const SITE_COLUMNS = Object.keys(lib.SITES);
 const ID_RE = /^[a-z0-9][a-z0-9._-]{0,99}$/;
 const today = () => new Date().toISOString().slice(0, 10);
-const urlsIn = text =>
-  [...new Set((String(text || "").match(/https?:\/\/[^\s<>)"']+/gi) || []).map(u => u.replace(/[.,;]+$/, "")))];
 
 function parseCsv(text) {
   const rows = [];
@@ -77,6 +77,10 @@ function parseSheet(text) {
   }
   if (!SITE_COLUMNS.some(s => s in col)) throw new Error(`The sheet needs at least one site column (${SITE_COLUMNS.join(", ")}).`);
 
+  for (const private_ of ["evidence", "note"]) {
+    if (private_ in col) console.log(`::warning::The sheet has a "${private_}" column. It is ignored on purpose: this repo is public, so it is never copied here.`);
+  }
+
   const errors = [];
   const rows = [];
   table.slice(1).forEach((cells, i) => {
@@ -101,7 +105,7 @@ function parseSheet(text) {
     const baseId = explicitId || slugify(name) || `${first.site}-${first.handle}`;
     rows.push({
       no, name, level, accounts, explicitId, baseId,
-      since: get("since"), evidence: urlsIn(get("evidence")).slice(0, 10), note: get("note").slice(0, 500)
+      since: get("since")
     });
   });
 
@@ -153,8 +157,10 @@ function plan(rows) {
     rec.level = r.level;
     if (r.since) rec.since = r.since;
     rec.accounts = r.accounts;
-    rec.evidence = r.evidence;
-    if (r.note) rec.note = r.note;
+    // Evidence and notes are not synced from the sheet. Keep whatever the record already had
+    // (for example from the "add" workflow) instead of wiping it.
+    rec.evidence = (old && Array.isArray(old.evidence)) ? old.evidence : [];
+    if (old && old.note) rec.note = old.note;
     rec.added = (old && old.added) || today();
     rec.source = "sheet";
     rec.history = history;
