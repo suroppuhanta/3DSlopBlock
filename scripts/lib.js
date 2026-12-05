@@ -8,7 +8,8 @@ const SITES = {
   cults: ["cults3d.com"],
   ks: ["kickstarter.com"],
   ig: ["instagram.com"],
-  patreon: ["patreon.com"]
+  patreon: ["patreon.com"],
+  facebook: ["facebook.com", "fb.com"]
 };
 // Instagram profile URLs have no /users/ part, so these first path segments are not profiles.
 const IG_RESERVED = new Set(["p", "reel", "reels", "explore", "accounts", "direct", "stories", "tv", "about",
@@ -18,6 +19,12 @@ const IG_RESERVED = new Set(["p", "reel", "reels", "explore", "accounts", "direc
 const PATREON_RESERVED = new Set(["posts", "home", "login", "signup", "join", "explore", "search", "pledges", "settings",
   "apps", "policy", "legal", "about", "membership", "product", "checkout", "messages", "notifications", "collection",
   "user", "api", "oauth2", "become-a-patron", "bepatron", "portal", "download", "pricing", "creators", "support"]);
+// Facebook: facebook.com/<name>, facebook.com/p/<name-id>, facebook.com/people/<name>/<id>,
+// facebook.com/profile.php?id=<id>. These first path segments are not profiles.
+const FB_RESERVED = new Set(["groups", "pages", "watch", "marketplace", "events", "share", "sharer", "sharer.php", "login",
+  "photo", "photos", "posts", "permalink.php", "story.php", "reel", "reels", "videos", "video", "hashtag", "help", "policies",
+  "settings", "notifications", "messages", "gaming", "stories", "public", "l.php", "dialog", "plugins", "home.php", "friends",
+  "bookmarks", "ads", "business", "about", "privacy", "search", "r.php", "recover", "checkpoint", "tr", "fundraisers", "login.php"]);
 const LEVELS = ["sloplist", "warnlist", "fraudlist"];
 // Older names, still read from existing records and converted the next time a record is written.
 const LEGACY_LEVELS = { traitorlist: "fraudlist", switchlist: "fraudlist", userlist: "sloplist" };
@@ -115,6 +122,15 @@ function parseProfileUrl(raw) {
     m = u.pathname.match(/^\/(?:cw?\/)?([^\/?#]+)/i);
     if (m && !/^\/cw?\//i.test(u.pathname) && PATREON_RESERVED.has(m[1].toLowerCase())) m = null;
     if (m && /^cw?$/i.test(m[1])) m = null;
+  } else if (site === "facebook") {
+    const parts = u.pathname.split("/").filter(Boolean);
+    const first = (parts[0] || "").toLowerCase();
+    let h = null;
+    if (first === "profile.php") h = /^\d+$/.test(u.searchParams.get("id") || "") ? u.searchParams.get("id") : null;
+    else if (first === "people") h = /^\d+$/.test(parts[2] || "") ? parts[2] : null;
+    else if (first === "p" || first === "pg") h = parts[1] || null;
+    else if (first && !FB_RESERVED.has(first)) h = parts[0];
+    m = h ? [null, h] : null;
   } else {
     m = u.pathname.match(/\/(?:users|profile)\/([^\/?#]+)/i);
   }
