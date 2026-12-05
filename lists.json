@@ -10,7 +10,9 @@
   ],
   "fraudlist": [
     "mmf:davalegames",
-    "mmf:rnestudio"
+    "mmf:rnestudio",
+    "patreon:davalegames",
+    "patreon:rnestudio"
   ],
   "creators": {
     "armageddon-minis": {
@@ -29,13 +31,15 @@
     "davale-games": {
       "name": "Davale Games",
       "accounts": [
-        "mmf:davalegames"
+        "mmf:davalegames",
+        "patreon:davalegames"
       ]
     },
     "rn-estudio": {
       "name": "RN Estudio",
       "accounts": [
-        "mmf:rnestudio"
+        "mmf:rnestudio",
+        "patreon:rnestudio"
       ]
     },
     "zap-games": {
@@ -51,6 +55,8 @@
     "mmf:brokenswordminiatures": "brokenswordminiatures",
     "mmf:davalegames": "davale-games",
     "mmf:rnestudio": "rn-estudio",
-    "mmf:zap-games": "zap-games"
+    "mmf:zap-games": "zap-games",
+    "patreon:davalegames": "davale-games",
+    "patreon:rnestudio": "rn-estudio"
   }
 }
