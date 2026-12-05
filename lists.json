@@ -17,7 +17,8 @@
     "mmf:davalegames",
     "mmf:rnestudio",
     "patreon:davalegames",
-    "patreon:rnestudio"
+    "patreon:rnestudio",
+    "twitter:rnestudio"
   ],
   "creators": {
     "armageddon-minis": {
@@ -54,7 +55,8 @@
       "accounts": [
         "mmf:rnestudio",
         "patreon:rnestudio",
-        "facebook:rn-estudio-196900433730687"
+        "facebook:rn-estudio-196900433730687",
+        "twitter:rnestudio"
       ]
     },
     "zap-games": {
@@ -77,6 +79,7 @@
     "mmf:rnestudio": "rn-estudio",
     "mmf:zap-games": "zap-games",
     "patreon:davalegames": "davale-games",
-    "patreon:rnestudio": "rn-estudio"
+    "patreon:rnestudio": "rn-estudio",
+    "twitter:rnestudio": "rn-estudio"
   }
 }
