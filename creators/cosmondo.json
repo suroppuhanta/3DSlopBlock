@@ -1,0 +1,46 @@
+{
+  "id": "cosmondo",
+  "name": "cosmondo",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "cosmondo",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "cosmondo",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "wycheselves",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "cosmondo_art",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "cosmondoart",
+      "verified": true
+    },
+    {
+      "site": "twitter",
+      "handle": "cosmondom",
+      "verified": true
+    }
+  ],
+  "evidence": [],
+  "added": "2026-12-05",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "level": "sloplist"
+    }
+  ]
+}

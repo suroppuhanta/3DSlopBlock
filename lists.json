@@ -1,10 +1,16 @@
 {
   "version": 2,
   "sloplist": [
+    "cults:cosmondo",
+    "facebook:cosmondoart",
+    "ig:cosmondo_art",
     "ks:miniforge3d",
+    "ks:wycheselves",
     "mmf:armageddonminis",
+    "mmf:cosmondo",
     "mmf:miniforge3d",
-    "mmf:zap-games"
+    "mmf:zap-games",
+    "twitter:cosmondom"
   ],
   "warnlist": [
     "facebook:elbigmanu",
@@ -33,6 +39,17 @@
         "mmf:brokenswordminiatures",
         "ig:el_big_manu",
         "facebook:elbigmanu"
+      ]
+    },
+    "cosmondo": {
+      "name": "cosmondo",
+      "accounts": [
+        "mmf:cosmondo",
+        "cults:cosmondo",
+        "ks:wycheselves",
+        "ig:cosmondo_art",
+        "facebook:cosmondoart",
+        "twitter:cosmondom"
       ]
     },
     "davale-games": {
@@ -67,19 +84,25 @@
     }
   },
   "index": {
+    "cults:cosmondo": "cosmondo",
     "facebook:100063785580582": "rn-estudio",
+    "facebook:cosmondoart": "cosmondo",
     "facebook:davalegames": "davale-games",
     "facebook:elbigmanu": "brokenswordminiatures",
+    "ig:cosmondo_art": "cosmondo",
     "ig:el_big_manu": "brokenswordminiatures",
     "ks:miniforge3d": "mini-forge",
+    "ks:wycheselves": "cosmondo",
     "mmf:armageddonminis": "armageddon-minis",
     "mmf:brokenswordminiatures": "brokenswordminiatures",
+    "mmf:cosmondo": "cosmondo",
     "mmf:davalegames": "davale-games",
     "mmf:miniforge3d": "mini-forge",
     "mmf:rnestudio": "rn-estudio",
     "mmf:zap-games": "zap-games",
     "patreon:davalegames": "davale-games",
     "patreon:rnestudio": "rn-estudio",
+    "twitter:cosmondom": "cosmondo",
     "twitter:rnestudio": "rn-estudio"
   }
 }
