@@ -9,7 +9,8 @@ const SITES = {
   ks: ["kickstarter.com"],
   ig: ["instagram.com"],
   patreon: ["patreon.com"],
-  facebook: ["facebook.com", "fb.com"]
+  facebook: ["facebook.com", "fb.com"],
+  twitter: ["twitter.com", "x.com"]
 };
 // Instagram profile URLs have no /users/ part, so these first path segments are not profiles.
 const IG_RESERVED = new Set(["p", "reel", "reels", "explore", "accounts", "direct", "stories", "tv", "about",
@@ -25,6 +26,10 @@ const FB_RESERVED = new Set(["groups", "pages", "watch", "marketplace", "events"
   "photo", "photos", "posts", "permalink.php", "story.php", "reel", "reels", "videos", "video", "hashtag", "help", "policies",
   "settings", "notifications", "messages", "gaming", "stories", "public", "l.php", "dialog", "plugins", "home.php", "friends",
   "bookmarks", "ads", "business", "about", "privacy", "search", "r.php", "recover", "checkpoint", "tr", "fundraisers", "login.php"]);
+// Twitter/X profiles are twitter.com/<name> or x.com/<name>; these first path segments are not profiles.
+const TWITTER_RESERVED = new Set(["home", "explore", "search", "notifications", "messages", "i", "settings", "compose",
+  "login", "signup", "intent", "share", "hashtag", "tos", "privacy", "about", "jobs", "download", "following", "followers",
+  "lists", "bookmarks", "communities", "premium", "verified", "account", "logout", "oauth", "web", "who_to_follow"]);
 const LEVELS = ["sloplist", "warnlist", "fraudlist"];
 // Older names, still read from existing records and converted the next time a record is written.
 const LEGACY_LEVELS = { traitorlist: "fraudlist", switchlist: "fraudlist", userlist: "sloplist" };
@@ -122,6 +127,9 @@ function parseProfileUrl(raw) {
     m = u.pathname.match(/^\/(?:cw?\/)?([^\/?#]+)/i);
     if (m && !/^\/cw?\//i.test(u.pathname) && PATREON_RESERVED.has(m[1].toLowerCase())) m = null;
     if (m && /^cw?$/i.test(m[1])) m = null;
+  } else if (site === "twitter") {
+    m = u.pathname.match(/^\/([^\/?#]+)/);
+    if (m && TWITTER_RESERVED.has(m[1].toLowerCase())) m = null;
   } else if (site === "facebook") {
     const parts = u.pathname.split("/").filter(Boolean);
     const first = (parts[0] || "").toLowerCase();
