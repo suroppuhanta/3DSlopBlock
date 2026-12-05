@@ -13,6 +13,7 @@
   ],
   "fraudlist": [
     "facebook:davalegames",
+    "facebook:rn-estudio-196900433730687",
     "mmf:davalegames",
     "mmf:rnestudio",
     "patreon:davalegames",
@@ -52,7 +53,8 @@
       "name": "RN Estudio",
       "accounts": [
         "mmf:rnestudio",
-        "patreon:rnestudio"
+        "patreon:rnestudio",
+        "facebook:rn-estudio-196900433730687"
       ]
     },
     "zap-games": {
@@ -65,6 +67,7 @@
   "index": {
     "facebook:davalegames": "davale-games",
     "facebook:elbigmanu": "brokenswordminiatures",
+    "facebook:rn-estudio-196900433730687": "rn-estudio",
     "ig:el_big_manu": "brokenswordminiatures",
     "ks:miniforge3d": "mini-forge",
     "mmf:armageddonminis": "armageddon-minis",
