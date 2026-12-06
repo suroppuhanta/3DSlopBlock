@@ -20,7 +20,12 @@
     },
     {
       "site": "patreon",
-      "handle": "profile",
+      "handle": "71638207",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "Monolith.Arts.3D",
       "verified": true
     }
   ],

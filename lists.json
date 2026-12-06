@@ -24,6 +24,7 @@
     "facebook:100063785580582",
     "facebook:arcanumworkshop",
     "facebook:davalegames",
+    "facebook:monolith.arts.3d",
     "ig:arcanum_workshop",
     "ig:monolith_arts",
     "ks:arcanumworkshop",
@@ -32,9 +33,9 @@
     "mmf:davalegames",
     "mmf:monolitharts",
     "mmf:rnestudio",
+    "patreon:71638207",
     "patreon:arcanumworkshop",
     "patreon:davalegames",
-    "patreon:profile",
     "patreon:rnestudio",
     "twitter:rnestudio"
   ],
@@ -98,7 +99,8 @@
         "mmf:MonolithArts",
         "ks:forgottenancients",
         "ig:monolith_arts",
-        "patreon:profile"
+        "patreon:71638207",
+        "facebook:Monolith.Arts.3D"
       ]
     },
     "rn-estudio": {
@@ -126,6 +128,7 @@
     "facebook:cosmondoart": "cosmondo",
     "facebook:davalegames": "davale-games",
     "facebook:elbigmanu": "brokenswordminiatures",
+    "facebook:monolith.arts.3d": "monolitharts",
     "ig:arcanum_workshop": "arcanumworkshop",
     "ig:cosmondo_art": "cosmondo",
     "ig:el_big_manu": "brokenswordminiatures",
@@ -144,9 +147,9 @@
     "mmf:monolitharts": "monolitharts",
     "mmf:rnestudio": "rn-estudio",
     "mmf:zap-games": "zap-games",
+    "patreon:71638207": "monolitharts",
     "patreon:arcanumworkshop": "arcanumworkshop",
     "patreon:davalegames": "davale-games",
-    "patreon:profile": "monolitharts",
     "patreon:rnestudio": "rn-estudio",
     "twitter:cosmondom": "cosmondo",
     "twitter:rnestudio": "rn-estudio"
