@@ -7,9 +7,18 @@
       "site": "mmf",
       "handle": "armageddonminis",
       "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "armageddonminis",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "armageddon-minis",
+      "verified": true
     }
   ],
-  "evidence": [],
   "added": "2026-12-04",
   "source": "sheet",
   "history": [

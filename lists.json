@@ -1,9 +1,11 @@
 {
   "version": 2,
   "sloplist": [
+    "cults:armageddonminis",
     "cults:cosmondo",
     "facebook:cosmondoart",
     "ig:cosmondo_art",
+    "ks:armageddon-minis",
     "ks:miniforge3d",
     "ks:wycheselves",
     "mmf:armageddonminis",
@@ -30,7 +32,9 @@
     "armageddon-minis": {
       "name": "Armageddon Minis",
       "accounts": [
-        "mmf:armageddonminis"
+        "mmf:armageddonminis",
+        "cults:armageddonminis",
+        "ks:armageddon-minis"
       ]
     },
     "brokenswordminiatures": {
@@ -84,6 +88,7 @@
     }
   },
   "index": {
+    "cults:armageddonminis": "armageddon-minis",
     "cults:cosmondo": "cosmondo",
     "facebook:100063785580582": "rn-estudio",
     "facebook:cosmondoart": "cosmondo",
@@ -91,6 +96,7 @@
     "facebook:elbigmanu": "brokenswordminiatures",
     "ig:cosmondo_art": "cosmondo",
     "ig:el_big_manu": "brokenswordminiatures",
+    "ks:armageddon-minis": "armageddon-minis",
     "ks:miniforge3d": "mini-forge",
     "ks:wycheselves": "cosmondo",
     "mmf:armageddonminis": "armageddon-minis",
