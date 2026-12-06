@@ -17,7 +17,7 @@ const IG_RESERVED = new Set(["p", "reel", "reels", "explore", "accounts", "direc
   "legal", "developer", "web", "challenge", "emails", "press", "privacy", "directory", "nametag", "oauth", "session"]);
 // Patreon creator pages are patreon.com/<name>, patreon.com/c/<name> or patreon.com/cw/<name>.
 // Anything else in the first path segment (posts, join, login, ...) is not a profile.
-const PATREON_RESERVED = new Set(["posts", "home", "login", "signup", "join", "explore", "search", "pledges", "settings",
+const PATREON_RESERVED = new Set(["profile", "posts", "home", "login", "signup", "join", "explore", "search", "pledges", "settings",
   "apps", "policy", "legal", "about", "membership", "product", "checkout", "messages", "notifications", "collection",
   "user", "api", "oauth2", "become-a-patron", "bepatron", "portal", "download", "pricing", "creators", "support"]);
 // Facebook: facebook.com/<name>, facebook.com/p/<name-id>, facebook.com/people/<name>/<id>, facebook.com/pages/<name>/<id>,
@@ -138,8 +138,11 @@ function parseProfileUrl(raw) {
     m = u.pathname.match(/^\/([^\/?#]+)/);
     if (m && IG_RESERVED.has(m[1].toLowerCase())) m = null;
   } else if (site === "patreon") {
-    m = u.pathname.match(/^\/(?:cw?\/)?([^\/?#]+)/i);
-    if (m && !/^\/cw?\//i.test(u.pathname) && PATREON_RESERVED.has(m[1].toLowerCase())) m = null;
+    // Older and share links use the numeric user id: /user?u=71638207, /profile/creators?u=71638207
+    const uid = u.searchParams.get("u");
+    if (/^\/(?:user|profile)(?:\/|$)/i.test(u.pathname) && /^\d{1,20}$/.test(uid || "")) m = [null, uid];
+    else m = u.pathname.match(/^\/(?:cw?\/)?([^\/?#]+)/i);
+    if (m && m[0] !== null && !/^\/cw?\//i.test(u.pathname) && PATREON_RESERVED.has(m[1].toLowerCase())) m = null;
     if (m && /^cw?$/i.test(m[1])) m = null;
   } else if (site === "twitter") {
     m = u.pathname.match(/^\/([^\/?#]+)/);
