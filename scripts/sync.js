@@ -57,7 +57,7 @@ function accountsFromCell(cell, site, where, errors) {
       if (!p || p.site !== site) { errors.push(`${where}: "${tok}" is not a ${site} profile URL`); continue; }
       handle = p.handle;
     } else {
-      handle = tok.replace(/^@/, "").toLowerCase();
+      handle = tok.replace(/^@/, "");
       if (!lib.HANDLE_RE.test(handle)) { errors.push(`${where}: "${tok}" is not a valid ${site} handle`); continue; }
     }
     out.push({ site, handle, verified });
@@ -102,7 +102,7 @@ function parseSheet(text) {
     let explicitId = get("id").toLowerCase();
     if (explicitId && !ID_RE.test(explicitId)) { errors.push(`${where}: id "${explicitId}" may only use a-z, 0-9, dot, dash and underscore`); explicitId = ""; }
     const first = accounts.find(a => a.verified);
-    const baseId = explicitId || slugify(name) || `${first.site}-${first.handle}`;
+    const baseId = explicitId || slugify(name) || slugify(`${first.site}-${first.handle}`);
     rows.push({
       no, name, level, accounts, explicitId, baseId
     });

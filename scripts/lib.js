@@ -42,6 +42,9 @@ const HANDLE_RE = /^[A-Za-z0-9._-](?:[A-Za-z0-9._ -]{0,98}[A-Za-z0-9._-])?$/;
 // A Facebook "name-<digits>" handle and the bare numeric id are the same page, so ident reduces
 // both to the id (same rule as the extension's canon()).
 const key = a => a.site + ":" + a.handle.toLowerCase();
+// label: like key, but the handle keeps its original case. Used for the creators table, whose accounts
+// are turned into links (Cults addresses are case sensitive).
+const label = a => a.site + ":" + a.handle;
 const ident = a => {
   const h = a.handle.toLowerCase();
   if (a.site === "facebook") {
@@ -112,7 +115,7 @@ function build() {
     for (const a of listed) { out[rec.level].push(key(a)); index[key(a)] = rec.id; }
     const c = {
       name: rec.name || rec.id,
-      accounts: [...listed].sort((x, y) => siteOrder(x) - siteOrder(y) || (x.handle.toLowerCase() < y.handle.toLowerCase() ? -1 : 1)).map(key)
+      accounts: [...listed].sort((x, y) => siteOrder(x) - siteOrder(y) || (x.handle.toLowerCase() < y.handle.toLowerCase() ? -1 : 1)).map(label)
     };
     creators[rec.id] = c;
   }
@@ -158,7 +161,7 @@ function parseProfileUrl(raw) {
   try { handle = decodeURIComponent(m[1]); } catch (e) { return null; }
   handle = handle.replace(/^@/, "");
   if (!HANDLE_RE.test(handle)) return null;
-  return { site, handle: handle.toLowerCase() };
+  return { site, handle }; // case kept: some sites (Cults) are case sensitive in the address; comparing uses key()/ident()
 }
 
-module.exports = { ROOT, DIR, SITES, LEVELS, LEGACY_LEVELS, HANDLE_RE, key, ident, readAll, validate, build, parseProfileUrl };
+module.exports = { ROOT, DIR, SITES, LEVELS, LEGACY_LEVELS, HANDLE_RE, key, ident, label, readAll, validate, build, parseProfileUrl };
