@@ -35,7 +35,8 @@ const TWITTER_RESERVED = new Set(["home", "explore", "search", "notifications", 
 const LEVELS = ["sloplist", "warnlist", "fraudlist"];
 // Older names, still read from existing records and converted the next time a record is written.
 const LEGACY_LEVELS = { traitorlist: "fraudlist", switchlist: "fraudlist", userlist: "sloplist" };
-const HANDLE_RE = /^[A-Za-z0-9._-]{1,100}$/;
+// MyMiniFactory names can contain spaces (/users/Arcanum%20Workshop), so inner spaces are allowed.
+const HANDLE_RE = /^[A-Za-z0-9._-](?:[A-Za-z0-9._ -]{0,98}[A-Za-z0-9._-])?$/;
 
 // key: how an account is written in lists.json (and shown). ident: how two accounts are compared.
 // A Facebook "name-<digits>" handle and the bare numeric id are the same page, so ident reduces
