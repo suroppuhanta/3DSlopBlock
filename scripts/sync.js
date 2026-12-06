@@ -1,7 +1,7 @@
 // Syncs creator records from the Google Sheet (published as CSV), then rebuilds lists.json.
 //
 // Sheet columns (header row, any order, extra columns ignored):
-//   name, level, mmf, cults, ks, ig, since, id
+//   name, level, mmf, cults, ks, twitter, ig, patreon, facebook, id
 // - level: sloplist | warnlist | fraudlist. An empty level means "not listed" (a draft row).
 // - site columns: one or more handles or profile URLs separated by spaces or commas.
 //   Put ? in front of an alias that is NOT confirmed (kept in the repo, never listed or shown).
@@ -104,14 +104,13 @@ function parseSheet(text) {
     const first = accounts.find(a => a.verified);
     const baseId = explicitId || slugify(name) || `${first.site}-${first.handle}`;
     rows.push({
-      no, name, level, accounts, explicitId, baseId,
-      since: get("since")
+      no, name, level, accounts, explicitId, baseId
     });
   });
 
   const seenAccount = new Map();
   for (const r of rows) for (const a of r.accounts) {
-    const k = lib.key(a);
+    const k = lib.ident(a);
     if (seenAccount.has(k) && seenAccount.get(k) !== r.no) errors.push(`${k} appears in row ${seenAccount.get(k)} and row ${r.no}`);
     seenAccount.set(k, r.no);
   }
@@ -123,7 +122,7 @@ function plan(rows) {
   const existing = lib.readAll();
   const byId = new Map(existing.map(e => [e.rec.id, e]));
   const byAccount = new Map();
-  for (const e of existing) for (const a of e.rec.accounts) byAccount.set(lib.key(a), e);
+  for (const e of existing) for (const a of e.rec.accounts) byAccount.set(lib.ident(a), e);
 
   const errors = [];
   const taken = new Set(existing.map(e => e.rec.id));
@@ -134,7 +133,7 @@ function plan(rows) {
   for (const r of rows) {
     const cands = new Set();
     if (r.explicitId && byId.has(r.explicitId)) cands.add(byId.get(r.explicitId));
-    for (const a of r.accounts) if (byAccount.has(lib.key(a))) cands.add(byAccount.get(lib.key(a)));
+    for (const a of r.accounts) if (byAccount.has(lib.ident(a))) cands.add(byAccount.get(lib.ident(a)));
     if (cands.size > 1) { errors.push(`Row ${r.no} matches ${cands.size} existing records (${[...cands].map(c => c.file).join(", ")}). Merge them by hand first.`); continue; }
     const match = cands.size ? [...cands][0] : null;
     if (match && used.has(match.file)) { errors.push(`Rows ${used.get(match.file)} and ${r.no} both belong to ${match.file}`); continue; }
@@ -155,12 +154,8 @@ function plan(rows) {
     const rec = { id };
     if (r.name) rec.name = r.name;
     rec.level = r.level;
-    if (r.since) rec.since = r.since;
     rec.accounts = r.accounts;
-    // Evidence and notes are not synced from the sheet. Keep whatever the record already had
-    // (for example from the "add" workflow) instead of wiping it.
-    rec.evidence = (old && Array.isArray(old.evidence)) ? old.evidence : [];
-    if (old && old.note) rec.note = old.note;
+    // No evidence or notes are stored: this repo is public.
     rec.added = (old && old.added) || today();
     rec.source = "sheet";
     rec.history = history;

@@ -20,12 +20,14 @@ const IG_RESERVED = new Set(["p", "reel", "reels", "explore", "accounts", "direc
 const PATREON_RESERVED = new Set(["posts", "home", "login", "signup", "join", "explore", "search", "pledges", "settings",
   "apps", "policy", "legal", "about", "membership", "product", "checkout", "messages", "notifications", "collection",
   "user", "api", "oauth2", "become-a-patron", "bepatron", "portal", "download", "pricing", "creators", "support"]);
-// Facebook: facebook.com/<name>, facebook.com/p/<name-id>, facebook.com/people/<name>/<id>,
+// Facebook: facebook.com/<name>, facebook.com/p/<name-id>, facebook.com/people/<name>/<id>, facebook.com/pages/<name>/<id>,
 // facebook.com/profile.php?id=<id>. These first path segments are not profiles.
 const FB_RESERVED = new Set(["groups", "pages", "watch", "marketplace", "events", "share", "sharer", "sharer.php", "login",
   "photo", "photos", "posts", "permalink.php", "story.php", "reel", "reels", "videos", "video", "hashtag", "help", "policies",
   "settings", "notifications", "messages", "gaming", "stories", "public", "l.php", "dialog", "plugins", "home.php", "friends",
-  "bookmarks", "ads", "business", "about", "privacy", "search", "r.php", "recover", "checkpoint", "tr", "fundraisers", "login.php"]);
+  "bookmarks", "ads", "business", "about", "privacy", "search", "r.php", "recover", "checkpoint", "tr", "fundraisers", "login.php",
+  "saved", "feeds", "live", "memories", "media", "notes", "places", "jobs", "lite", "me", "menu", "directory", "maps",
+  "messenger", "commerce", "reg", "signup", "ajax"]);
 // Twitter/X profiles are twitter.com/<name> or x.com/<name>; these first path segments are not profiles.
 const TWITTER_RESERVED = new Set(["home", "explore", "search", "notifications", "messages", "i", "settings", "compose",
   "login", "signup", "intent", "share", "hashtag", "tos", "privacy", "about", "jobs", "download", "following", "followers",
@@ -35,7 +37,18 @@ const LEVELS = ["sloplist", "warnlist", "fraudlist"];
 const LEGACY_LEVELS = { traitorlist: "fraudlist", switchlist: "fraudlist", userlist: "sloplist" };
 const HANDLE_RE = /^[A-Za-z0-9._-]{1,100}$/;
 
+// key: how an account is written in lists.json (and shown). ident: how two accounts are compared.
+// A Facebook "name-<digits>" handle and the bare numeric id are the same page, so ident reduces
+// both to the id (same rule as the extension's canon()).
 const key = a => a.site + ":" + a.handle.toLowerCase();
+const ident = a => {
+  const h = a.handle.toLowerCase();
+  if (a.site === "facebook") {
+    const m = h.match(/-(\d{8,})$/);
+    if (m) return "facebook:" + m[1];
+  }
+  return a.site + ":" + h;
+};
 
 function readAll() {
   fs.mkdirSync(DIR, { recursive: true });
@@ -59,9 +72,7 @@ function validate(items) {
   for (const { file, rec } of items) {
     if (rec.id !== file.replace(/\.json$/, "")) errors.push(`${file}: "id" must match the file name`);
     if (!LEVELS.includes(rec.level)) errors.push(`${file}: "level" must be one of ${LEVELS.join(", ")}`);
-    for (const f of ["name", "since", "note"]) {
-      if (rec[f] !== undefined && typeof rec[f] !== "string") errors.push(`${file}: "${f}" must be text`);
-    }
+    if (rec.name !== undefined && typeof rec.name !== "string") errors.push(`${file}: "name" must be text`);
     if (rec.source !== undefined && !["sheet", "manual"].includes(rec.source)) errors.push(`${file}: "source" must be sheet or manual`);
     if (rec.history !== undefined && !Array.isArray(rec.history)) errors.push(`${file}: "history" must be a list`);
     if (!Array.isArray(rec.accounts) || !rec.accounts.length) {
@@ -72,7 +83,7 @@ function validate(items) {
       if (!a || !SITES[a.site]) { errors.push(`${file}: unknown site "${a && a.site}"`); continue; }
       if (!HANDLE_RE.test(a.handle || "")) { errors.push(`${file}: bad handle "${a.handle}"`); continue; }
       if (a.verified !== undefined && typeof a.verified !== "boolean") { errors.push(`${file}: "verified" must be true or false`); continue; }
-      const k = key(a);
+      const k = ident(a);
       if (seen.has(k) && seen.get(k) !== file) errors.push(`${k} is in both ${seen.get(k)} and ${file}`);
       seen.set(k, file);
     }
@@ -102,7 +113,6 @@ function build() {
       name: rec.name || rec.id,
       accounts: [...listed].sort((x, y) => siteOrder(x) - siteOrder(y) || (x.handle.toLowerCase() < y.handle.toLowerCase() ? -1 : 1)).map(key)
     };
-    if (rec.since) c.since = rec.since;
     creators[rec.id] = c;
   }
   for (const l of LEVELS) out[l] = [...new Set(out[l])].sort();
@@ -135,9 +145,9 @@ function parseProfileUrl(raw) {
     const first = (parts[0] || "").toLowerCase();
     let h = null;
     if (first === "profile.php") h = /^\d+$/.test(u.searchParams.get("id") || "") ? u.searchParams.get("id") : null;
-    else if (first === "people") h = /^\d+$/.test(parts[2] || "") ? parts[2] : null;
+    else if (first === "people" || first === "pages") h = /^\d+$/.test(parts[2] || "") ? parts[2] : null;
     else if (first === "p" || first === "pg") h = parts[1] || null;
-    else if (first && !FB_RESERVED.has(first)) h = parts[0];
+    else if (first && !FB_RESERVED.has(first) && !first.endsWith(".php")) h = parts[0];
     m = h ? [null, h] : null;
   } else {
     m = u.pathname.match(/\/(?:users|profile)\/([^\/?#]+)/i);
@@ -150,4 +160,4 @@ function parseProfileUrl(raw) {
   return { site, handle: handle.toLowerCase() };
 }
 
-module.exports = { ROOT, DIR, SITES, LEVELS, LEGACY_LEVELS, HANDLE_RE, key, readAll, validate, build, parseProfileUrl };
+module.exports = { ROOT, DIR, SITES, LEVELS, LEGACY_LEVELS, HANDLE_RE, key, ident, readAll, validate, build, parseProfileUrl };
