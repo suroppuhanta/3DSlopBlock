@@ -20,15 +20,32 @@
     "mmf:brokenswordminiatures"
   ],
   "fraudlist": [
+    "cults:arcanumworkshop",
     "facebook:100063785580582",
+    "facebook:arcanumworkshop",
     "facebook:davalegames",
+    "ig:arcanum_workshop",
+    "ks:arcanumworkshop",
+    "mmf:arcanum workshop",
     "mmf:davalegames",
     "mmf:rnestudio",
+    "patreon:arcanumworkshop",
     "patreon:davalegames",
     "patreon:rnestudio",
     "twitter:rnestudio"
   ],
   "creators": {
+    "arcanumworkshop": {
+      "name": "arcanumworkshop",
+      "accounts": [
+        "mmf:arcanum workshop",
+        "cults:arcanumworkshop",
+        "ks:arcanumworkshop",
+        "ig:arcanum_workshop",
+        "patreon:arcanumworkshop",
+        "facebook:arcanumworkshop"
+      ]
+    },
     "armageddon-minis": {
       "name": "Armageddon Minis",
       "accounts": [
@@ -88,17 +105,22 @@
     }
   },
   "index": {
+    "cults:arcanumworkshop": "arcanumworkshop",
     "cults:armageddonminis": "armageddon-minis",
     "cults:cosmondo": "cosmondo",
     "facebook:100063785580582": "rn-estudio",
+    "facebook:arcanumworkshop": "arcanumworkshop",
     "facebook:cosmondoart": "cosmondo",
     "facebook:davalegames": "davale-games",
     "facebook:elbigmanu": "brokenswordminiatures",
+    "ig:arcanum_workshop": "arcanumworkshop",
     "ig:cosmondo_art": "cosmondo",
     "ig:el_big_manu": "brokenswordminiatures",
+    "ks:arcanumworkshop": "arcanumworkshop",
     "ks:armageddon-minis": "armageddon-minis",
     "ks:miniforge3d": "mini-forge",
     "ks:wycheselves": "cosmondo",
+    "mmf:arcanum workshop": "arcanumworkshop",
     "mmf:armageddonminis": "armageddon-minis",
     "mmf:brokenswordminiatures": "brokenswordminiatures",
     "mmf:cosmondo": "cosmondo",
@@ -106,6 +128,7 @@
     "mmf:miniforge3d": "mini-forge",
     "mmf:rnestudio": "rn-estudio",
     "mmf:zap-games": "zap-games",
+    "patreon:arcanumworkshop": "arcanumworkshop",
     "patreon:davalegames": "davale-games",
     "patreon:rnestudio": "rn-estudio",
     "twitter:cosmondom": "cosmondo",
