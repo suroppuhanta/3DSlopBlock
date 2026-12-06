@@ -25,12 +25,16 @@
     "facebook:arcanumworkshop",
     "facebook:davalegames",
     "ig:arcanum_workshop",
+    "ig:monolith_arts",
     "ks:arcanumworkshop",
+    "ks:forgottenancients",
     "mmf:arcanum workshop",
     "mmf:davalegames",
+    "mmf:monolitharts",
     "mmf:rnestudio",
     "patreon:arcanumworkshop",
     "patreon:davalegames",
+    "patreon:profile",
     "patreon:rnestudio",
     "twitter:rnestudio"
   ],
@@ -38,26 +42,26 @@
     "arcanumworkshop": {
       "name": "arcanumworkshop",
       "accounts": [
-        "mmf:arcanum workshop",
-        "cults:arcanumworkshop",
+        "mmf:Arcanum Workshop",
+        "cults:ArcanumWorkshop",
         "ks:arcanumworkshop",
         "ig:arcanum_workshop",
-        "patreon:arcanumworkshop",
-        "facebook:arcanumworkshop"
+        "patreon:ArcanumWorkshop",
+        "facebook:ArcanumWorkshop"
       ]
     },
     "armageddon-minis": {
       "name": "Armageddon Minis",
       "accounts": [
-        "mmf:armageddonminis",
-        "cults:armageddonminis",
+        "mmf:ArmageddonMinis",
+        "cults:ArmageddonMinis",
         "ks:armageddon-minis"
       ]
     },
     "brokenswordminiatures": {
       "name": "BROKENSWORDMINIATURES",
       "accounts": [
-        "mmf:brokenswordminiatures",
+        "mmf:BROKENSWORDMINIATURES",
         "ig:el_big_manu",
         "facebook:elbigmanu"
       ]
@@ -69,8 +73,8 @@
         "cults:cosmondo",
         "ks:wycheselves",
         "ig:cosmondo_art",
-        "facebook:cosmondoart",
-        "twitter:cosmondom"
+        "facebook:CosmondoArt",
+        "twitter:CosmondoM"
       ]
     },
     "davale-games": {
@@ -84,8 +88,17 @@
     "mini-forge": {
       "name": "Mini Forge",
       "accounts": [
-        "mmf:miniforge3d",
+        "mmf:MiniForge3d",
         "ks:miniforge3d"
+      ]
+    },
+    "monolitharts": {
+      "name": "monolitharts",
+      "accounts": [
+        "mmf:MonolithArts",
+        "ks:forgottenancients",
+        "ig:monolith_arts",
+        "patreon:profile"
       ]
     },
     "rn-estudio": {
@@ -94,7 +107,7 @@
         "mmf:rnestudio",
         "patreon:rnestudio",
         "facebook:100063785580582",
-        "twitter:rnestudio"
+        "twitter:RNestudio"
       ]
     },
     "zap-games": {
@@ -116,8 +129,10 @@
     "ig:arcanum_workshop": "arcanumworkshop",
     "ig:cosmondo_art": "cosmondo",
     "ig:el_big_manu": "brokenswordminiatures",
+    "ig:monolith_arts": "monolitharts",
     "ks:arcanumworkshop": "arcanumworkshop",
     "ks:armageddon-minis": "armageddon-minis",
+    "ks:forgottenancients": "monolitharts",
     "ks:miniforge3d": "mini-forge",
     "ks:wycheselves": "cosmondo",
     "mmf:arcanum workshop": "arcanumworkshop",
@@ -126,10 +141,12 @@
     "mmf:cosmondo": "cosmondo",
     "mmf:davalegames": "davale-games",
     "mmf:miniforge3d": "mini-forge",
+    "mmf:monolitharts": "monolitharts",
     "mmf:rnestudio": "rn-estudio",
     "mmf:zap-games": "zap-games",
     "patreon:arcanumworkshop": "arcanumworkshop",
     "patreon:davalegames": "davale-games",
+    "patreon:profile": "monolitharts",
     "patreon:rnestudio": "rn-estudio",
     "twitter:cosmondom": "cosmondo",
     "twitter:rnestudio": "rn-estudio"

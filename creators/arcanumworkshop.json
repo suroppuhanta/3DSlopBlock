@@ -5,12 +5,12 @@
   "accounts": [
     {
       "site": "mmf",
-      "handle": "arcanum workshop",
+      "handle": "Arcanum Workshop",
       "verified": true
     },
     {
       "site": "cults",
-      "handle": "arcanumworkshop",
+      "handle": "ArcanumWorkshop",
       "verified": true
     },
     {
@@ -25,12 +25,12 @@
     },
     {
       "site": "patreon",
-      "handle": "arcanumworkshop",
+      "handle": "ArcanumWorkshop",
       "verified": true
     },
     {
       "site": "facebook",
-      "handle": "arcanumworkshop",
+      "handle": "ArcanumWorkshop",
       "verified": true
     }
   ],

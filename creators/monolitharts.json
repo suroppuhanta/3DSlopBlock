@@ -1,0 +1,35 @@
+{
+  "id": "monolitharts",
+  "name": "monolitharts",
+  "level": "fraudlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "MonolithArts",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "forgottenancients",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "monolith_arts",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "profile",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-06",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-06",
+      "level": "fraudlist"
+    }
+  ]
+}
