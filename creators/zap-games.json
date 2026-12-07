@@ -1,0 +1,20 @@
+{
+  "id": "zap-games",
+  "name": "ZAP Games",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "zap-games",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-04",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-04",
+      "level": "sloplist"
+    }
+  ]
+}

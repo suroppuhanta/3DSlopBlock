@@ -1,0 +1,45 @@
+{
+  "id": "arcanumworkshop",
+  "name": "arcanumworkshop",
+  "level": "fraudlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "Arcanum Workshop",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "ArcanumWorkshop",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "arcanumworkshop",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "arcanum_workshop",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "ArcanumWorkshop",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "ArcanumWorkshop",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-06",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-06",
+      "level": "fraudlist"
+    }
+  ]
+}

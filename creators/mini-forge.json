@@ -1,0 +1,25 @@
+{
+  "id": "mini-forge",
+  "name": "Mini Forge",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "MiniForge3d",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "miniforge3d",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-05",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "level": "sloplist"
+    }
+  ]
+}

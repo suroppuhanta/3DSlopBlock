@@ -1,0 +1,35 @@
+{
+  "id": "rn-estudio",
+  "name": "RN Estudio",
+  "level": "fraudlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "rnestudio",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "rnestudio",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "100063785580582",
+      "verified": true
+    },
+    {
+      "site": "twitter",
+      "handle": "RNestudio",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-04",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-04",
+      "level": "fraudlist"
+    }
+  ]
+}

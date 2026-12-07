@@ -1,0 +1,30 @@
+{
+  "id": "armageddon-minis",
+  "name": "Armageddon Minis",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "ArmageddonMinis",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "ArmageddonMinis",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "armageddon-minis",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-04",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-04",
+      "level": "sloplist"
+    }
+  ]
+}

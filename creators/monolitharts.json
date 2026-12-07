@@ -1,0 +1,40 @@
+{
+  "id": "monolitharts",
+  "name": "monolitharts",
+  "level": "fraudlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "MonolithArts",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "forgottenancients",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "monolith_arts",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "71638207",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "Monolith.Arts.3D",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-06",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-06",
+      "level": "fraudlist"
+    }
+  ]
+}
