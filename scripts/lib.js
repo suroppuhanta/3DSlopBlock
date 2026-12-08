@@ -105,23 +105,18 @@ function build() {
   const items = readAll();
   const errors = validate(items);
   if (errors.length) throw new Error(errors.join("\n"));
-  const out = { version: 3 };
-  for (const l of LEVELS) out[l] = [];
+  // One entry per creator. The extension builds its own lookup tables from this when it loads the file.
   const creators = {};
-  const index = {};
   for (const { rec } of items) {
     const listed = rec.accounts.filter(a => a.verified !== false);
     if (!listed.length) continue;
-    for (const a of listed) { out[rec.level].push(key(a)); index[key(a)] = rec.id; }
-    const c = {
+    creators[rec.id] = {
       name: rec.name || rec.id,
+      level: rec.level,
       accounts: [...listed].sort((x, y) => siteOrder(x) - siteOrder(y) || (x.handle.toLowerCase() < y.handle.toLowerCase() ? -1 : 1)).map(label)
     };
-    creators[rec.id] = c;
   }
-  for (const l of LEVELS) out[l] = [...new Set(out[l])].sort();
-  out.creators = sortKeys(creators);
-  out.index = sortKeys(index);
+  const out = { version: 4, creators: sortKeys(creators) };
   fs.writeFileSync(path.join(ROOT, "lists.json"), JSON.stringify(out, null, 2) + "\n");
   return out;
 }

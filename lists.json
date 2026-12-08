@@ -1,47 +1,9 @@
 {
-  "version": 3,
-  "sloplist": [
-    "cults:armageddonminis",
-    "cults:cosmondo",
-    "facebook:cosmondoart",
-    "ig:cosmondo_art",
-    "ks:armageddon-minis",
-    "ks:miniforge3d",
-    "ks:wycheselves",
-    "mmf:armageddonminis",
-    "mmf:cosmondo",
-    "mmf:miniforge3d",
-    "mmf:zap-games",
-    "twitter:cosmondom"
-  ],
-  "warnlist": [
-    "facebook:elbigmanu",
-    "ig:el_big_manu",
-    "mmf:brokenswordminiatures"
-  ],
-  "switchlist": [
-    "cults:arcanumworkshop",
-    "facebook:100063785580582",
-    "facebook:arcanumworkshop",
-    "facebook:davalegames",
-    "facebook:monolith.arts.3d",
-    "ig:arcanum_workshop",
-    "ig:monolith_arts",
-    "ks:arcanumworkshop",
-    "ks:forgottenancients",
-    "mmf:arcanum workshop",
-    "mmf:davalegames",
-    "mmf:monolitharts",
-    "mmf:rnestudio",
-    "patreon:71638207",
-    "patreon:arcanumworkshop",
-    "patreon:davalegames",
-    "patreon:rnestudio",
-    "twitter:rnestudio"
-  ],
+  "version": 4,
   "creators": {
     "arcanumworkshop": {
       "name": "arcanumworkshop",
+      "level": "switchlist",
       "accounts": [
         "mmf:Arcanum Workshop",
         "cults:ArcanumWorkshop",
@@ -53,6 +15,7 @@
     },
     "armageddon-minis": {
       "name": "Armageddon Minis",
+      "level": "sloplist",
       "accounts": [
         "mmf:ArmageddonMinis",
         "cults:ArmageddonMinis",
@@ -61,6 +24,7 @@
     },
     "brokenswordminiatures": {
       "name": "BROKENSWORDMINIATURES",
+      "level": "warnlist",
       "accounts": [
         "mmf:BROKENSWORDMINIATURES",
         "ig:el_big_manu",
@@ -69,6 +33,7 @@
     },
     "cosmondo": {
       "name": "cosmondo",
+      "level": "sloplist",
       "accounts": [
         "mmf:cosmondo",
         "cults:cosmondo",
@@ -80,6 +45,7 @@
     },
     "davale-games": {
       "name": "Davale Games",
+      "level": "switchlist",
       "accounts": [
         "mmf:davalegames",
         "patreon:davalegames",
@@ -88,6 +54,7 @@
     },
     "mini-forge": {
       "name": "Mini Forge",
+      "level": "sloplist",
       "accounts": [
         "mmf:MiniForge3d",
         "ks:miniforge3d"
@@ -95,6 +62,7 @@
     },
     "monolitharts": {
       "name": "monolitharts",
+      "level": "switchlist",
       "accounts": [
         "mmf:MonolithArts",
         "ks:forgottenancients",
@@ -105,6 +73,7 @@
     },
     "rn-estudio": {
       "name": "RN Estudio",
+      "level": "switchlist",
       "accounts": [
         "mmf:rnestudio",
         "patreon:rnestudio",
@@ -114,44 +83,10 @@
     },
     "zap-games": {
       "name": "ZAP Games",
+      "level": "sloplist",
       "accounts": [
         "mmf:zap-games"
       ]
     }
-  },
-  "index": {
-    "cults:arcanumworkshop": "arcanumworkshop",
-    "cults:armageddonminis": "armageddon-minis",
-    "cults:cosmondo": "cosmondo",
-    "facebook:100063785580582": "rn-estudio",
-    "facebook:arcanumworkshop": "arcanumworkshop",
-    "facebook:cosmondoart": "cosmondo",
-    "facebook:davalegames": "davale-games",
-    "facebook:elbigmanu": "brokenswordminiatures",
-    "facebook:monolith.arts.3d": "monolitharts",
-    "ig:arcanum_workshop": "arcanumworkshop",
-    "ig:cosmondo_art": "cosmondo",
-    "ig:el_big_manu": "brokenswordminiatures",
-    "ig:monolith_arts": "monolitharts",
-    "ks:arcanumworkshop": "arcanumworkshop",
-    "ks:armageddon-minis": "armageddon-minis",
-    "ks:forgottenancients": "monolitharts",
-    "ks:miniforge3d": "mini-forge",
-    "ks:wycheselves": "cosmondo",
-    "mmf:arcanum workshop": "arcanumworkshop",
-    "mmf:armageddonminis": "armageddon-minis",
-    "mmf:brokenswordminiatures": "brokenswordminiatures",
-    "mmf:cosmondo": "cosmondo",
-    "mmf:davalegames": "davale-games",
-    "mmf:miniforge3d": "mini-forge",
-    "mmf:monolitharts": "monolitharts",
-    "mmf:rnestudio": "rn-estudio",
-    "mmf:zap-games": "zap-games",
-    "patreon:71638207": "monolitharts",
-    "patreon:arcanumworkshop": "arcanumworkshop",
-    "patreon:davalegames": "davale-games",
-    "patreon:rnestudio": "rn-estudio",
-    "twitter:cosmondom": "cosmondo",
-    "twitter:rnestudio": "rn-estudio"
   }
 }
