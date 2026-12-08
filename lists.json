@@ -67,6 +67,14 @@
         "facebook:davalegames"
       ]
     },
+    "dimimini": {
+      "name": "dimimini",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:dimimini",
+        "cults:dimimini"
+      ]
+    },
     "eskiceminiature": {
       "name": "eskiceminiature",
       "level": "switchlist",
