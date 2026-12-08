@@ -1,0 +1,20 @@
+{
+  "id": "3dprintinguk",
+  "name": "3dprintinguk",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "3DprintingUK",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-08",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "level": "sloplist"
+    }
+  ]
+}

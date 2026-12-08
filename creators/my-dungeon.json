@@ -1,0 +1,35 @@
+{
+  "id": "my-dungeon",
+  "name": "my-dungeon",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "My-Dungeon",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "My_Dungeon",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "mydungeon",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "my.dungeon",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-08",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "level": "sloplist"
+    }
+  ]
+}

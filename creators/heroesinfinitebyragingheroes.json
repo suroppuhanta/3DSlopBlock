@@ -1,0 +1,45 @@
+{
+  "id": "heroesinfinitebyragingheroes",
+  "name": "heroesinfinitebyragingheroes",
+  "level": "switchlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "HeroesInfiniteByRagingHeroes",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "loudnraging",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "ragingheroes",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "HeroesInfinite",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "RagingHeroes",
+      "verified": true
+    },
+    {
+      "site": "twitter",
+      "handle": "ragingheroes",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-08",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "level": "switchlist"
+    }
+  ]
+}

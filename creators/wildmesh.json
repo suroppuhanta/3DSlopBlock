@@ -1,0 +1,30 @@
+{
+  "id": "wildmesh",
+  "name": "wildmesh",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "WildMesh",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "denofimagination",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "wildmesh",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-08",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "level": "sloplist"
+    }
+  ]
+}

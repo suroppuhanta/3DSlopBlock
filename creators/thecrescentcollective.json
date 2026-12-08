@@ -1,0 +1,20 @@
+{
+  "id": "thecrescentcollective",
+  "name": "thecrescentcollective",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "Thecrescentcollective",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-08",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "level": "sloplist"
+    }
+  ]
+}

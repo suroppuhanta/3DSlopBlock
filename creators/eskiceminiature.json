@@ -1,0 +1,45 @@
+{
+  "id": "eskiceminiature",
+  "name": "eskiceminiature",
+  "level": "switchlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "EskiceMiniature",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "Eskice",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "eskiceminiature01",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "eskiceminiature",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "eskiceminiature3d",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "eskiceminiature",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-08",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "level": "switchlist"
+    }
+  ]
+}

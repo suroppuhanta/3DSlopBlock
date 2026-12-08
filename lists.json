@@ -1,6 +1,13 @@
 {
   "version": 4,
   "creators": {
+    "3dprintinguk": {
+      "name": "3dprintinguk",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:3DprintingUK"
+      ]
+    },
     "arcanumworkshop": {
       "name": "arcanumworkshop",
       "level": "switchlist",
@@ -60,6 +67,38 @@
         "facebook:davalegames"
       ]
     },
+    "eskiceminiature": {
+      "name": "eskiceminiature",
+      "level": "switchlist",
+      "accounts": [
+        "mmf:EskiceMiniature",
+        "cults:Eskice",
+        "ks:eskiceminiature01",
+        "ig:eskiceminiature",
+        "patreon:eskiceminiature3d",
+        "facebook:eskiceminiature"
+      ]
+    },
+    "haito": {
+      "name": "haito",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:Haito",
+        "ks:haito"
+      ]
+    },
+    "heroesinfinitebyragingheroes": {
+      "name": "heroesinfinitebyragingheroes",
+      "level": "switchlist",
+      "accounts": [
+        "mmf:HeroesInfiniteByRagingHeroes",
+        "ks:loudnraging",
+        "ig:ragingheroes",
+        "patreon:HeroesInfinite",
+        "facebook:RagingHeroes",
+        "twitter:ragingheroes"
+      ]
+    },
     "mini-forge": {
       "name": "Mini Forge",
       "level": "sloplist",
@@ -77,6 +116,16 @@
         "ig:monolith_arts",
         "patreon:71638207",
         "facebook:Monolith.Arts.3D"
+      ]
+    },
+    "my-dungeon": {
+      "name": "my-dungeon",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:My-Dungeon",
+        "cults:My_Dungeon",
+        "ks:mydungeon",
+        "ig:my.dungeon"
       ]
     },
     "olderminiatures": {
@@ -97,6 +146,22 @@
         "patreon:rnestudio",
         "facebook:100063785580582",
         "twitter:RNestudio"
+      ]
+    },
+    "thecrescentcollective": {
+      "name": "thecrescentcollective",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:Thecrescentcollective"
+      ]
+    },
+    "wildmesh": {
+      "name": "wildmesh",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:WildMesh",
+        "ig:denofimagination",
+        "patreon:wildmesh"
       ]
     },
     "zap-games": {
