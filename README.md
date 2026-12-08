@@ -1,5 +1,7 @@
 # 3DSlopBlock
-
+<p align="center">
+<img src="images/icon_3dfilter.png" width="256">
+</p>
 A community-curated list of creators who use, or are suspected of using, generative AI to make 3D models and the images that sell them. It powers the **AI Filter for 3D Models** browser extension, which warns you before you buy from, back or follow a listed creator.
 
 The list is a community resource, not a verdict. Everything on it is a flag raised by people and checked by the maintainers, and anyone can ask for a review.
@@ -14,11 +16,11 @@ We think the platforms have not done enough about this. The filter aims to make 
 
 ## The three levels
 
-| Level | What it means |
-| --- | --- |
-| **Listed for generative AI use** | there is community-documented evidence that the creator uses generative AI in published products. |
-| **Suspected generative AI use** | the community has flagged credible indications, but not enough to confirm it. The flag is not applied lightly. |
-| **Reported change to generative AI** | The creator used to make human-made work and is reported by the community to have switched to, or started incorporating, generative AI. Older work may be human-made, newer work may not be. |
+| Level | What it means | Screenshots |
+| --- | --- | --- |
+| **Listed for generative AI use** | There is community-documented evidence that the creator uses generative AI in published products. | <a href="images\example_ai_confirmed.png"><img src="images\example_ai_confirmed.png" width="400"></a> |
+| **Suspected generative AI use** | The community has flagged credible indications, but not enough to confirm it. The flag is not applied lightly. | <a href="images\example_ai_suspected.png"><img src="images\example_ai_suspected.png" width="400"></a> |
+| **Reported change to generative AI** | The creator used to make human-made work and is reported by the community to have switched to, or started incorporating, generative AI. Older work may be human-made, newer work may not be. | <a href="images\example_ai_switched.png"><img src="images\example_ai_switched.png" width="400"></a> |
 
 Where a creator has accounts on several sites, they are listed together, so the warning follows them from one site to the next.
 
