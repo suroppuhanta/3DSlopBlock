@@ -31,6 +31,14 @@
         "facebook:elbigmanu"
       ]
     },
+    "brutikong": {
+      "name": "brutikong",
+      "level": "warnlist",
+      "accounts": [
+        "mmf:Brutikong",
+        "patreon:KongclaveMiniatures"
+      ]
+    },
     "cosmondo": {
       "name": "cosmondo",
       "level": "sloplist",
@@ -75,7 +83,10 @@
       "name": "olderminiatures",
       "level": "sloplist",
       "accounts": [
-        "mmf:Olderminiatures"
+        "mmf:Olderminiatures",
+        "cults:olderminiatures",
+        "ks:1889212233",
+        "patreon:OlderMiniatures"
       ]
     },
     "rn-estudio": {

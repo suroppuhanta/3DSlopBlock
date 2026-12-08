@@ -1,0 +1,25 @@
+{
+  "id": "brutikong",
+  "name": "brutikong",
+  "level": "warnlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "Brutikong",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "KongclaveMiniatures",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-08",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "level": "warnlist"
+    }
+  ]
+}
