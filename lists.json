@@ -71,6 +71,13 @@
         "facebook:Monolith.Arts.3D"
       ]
     },
+    "olderminiatures": {
+      "name": "olderminiatures",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:Olderminiatures"
+      ]
+    },
     "rn-estudio": {
       "name": "RN Estudio",
       "level": "switchlist",
