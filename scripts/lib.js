@@ -32,9 +32,9 @@ const FB_RESERVED = new Set(["groups", "pages", "watch", "marketplace", "events"
 const TWITTER_RESERVED = new Set(["home", "explore", "search", "notifications", "messages", "i", "settings", "compose",
   "login", "signup", "intent", "share", "hashtag", "tos", "privacy", "about", "jobs", "download", "following", "followers",
   "lists", "bookmarks", "communities", "premium", "verified", "account", "logout", "oauth", "web", "who_to_follow"]);
-const LEVELS = ["sloplist", "warnlist", "fraudlist"];
+const LEVELS = ["sloplist", "warnlist", "switchlist"];
 // Older names, still read from existing records and converted the next time a record is written.
-const LEGACY_LEVELS = { traitorlist: "fraudlist", switchlist: "fraudlist", userlist: "sloplist" };
+const LEGACY_LEVELS = { fraudlist: "switchlist", traitorlist: "switchlist", userlist: "sloplist" };
 // MyMiniFactory names can contain spaces (/users/Arcanum%20Workshop), so inner spaces are allowed.
 const HANDLE_RE = /^[A-Za-z0-9._-](?:[A-Za-z0-9._ -]{0,98}[A-Za-z0-9._-])?$/;
 
@@ -105,7 +105,7 @@ function build() {
   const items = readAll();
   const errors = validate(items);
   if (errors.length) throw new Error(errors.join("\n"));
-  const out = { version: 2 };
+  const out = { version: 3 };
   for (const l of LEVELS) out[l] = [];
   const creators = {};
   const index = {};

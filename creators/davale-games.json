@@ -1,7 +1,7 @@
 {
   "id": "davale-games",
   "name": "Davale Games",
-  "level": "fraudlist",
+  "level": "switchlist",
   "accounts": [
     {
       "site": "mmf",
@@ -24,7 +24,7 @@
   "history": [
     {
       "date": "2026-12-04",
-      "level": "fraudlist"
+      "level": "switchlist"
     }
   ]
 }

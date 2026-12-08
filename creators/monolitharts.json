@@ -1,7 +1,7 @@
 {
   "id": "monolitharts",
   "name": "monolitharts",
-  "level": "fraudlist",
+  "level": "switchlist",
   "accounts": [
     {
       "site": "mmf",
@@ -34,7 +34,7 @@
   "history": [
     {
       "date": "2026-12-06",
-      "level": "fraudlist"
+      "level": "switchlist"
     }
   ]
 }

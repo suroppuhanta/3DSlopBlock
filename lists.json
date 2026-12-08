@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "sloplist": [
     "cults:armageddonminis",
     "cults:cosmondo",
@@ -19,7 +19,7 @@
     "ig:el_big_manu",
     "mmf:brokenswordminiatures"
   ],
-  "fraudlist": [
+  "switchlist": [
     "cults:arcanumworkshop",
     "facebook:100063785580582",
     "facebook:arcanumworkshop",

@@ -2,7 +2,7 @@
 //
 // Sheet columns (header row, any order, extra columns ignored):
 //   name, level, mmf, cults, ks, twitter, ig, patreon, facebook, id
-// - level: sloplist | warnlist | fraudlist. An empty level means "not listed" (a draft row).
+// - level: sloplist | warnlist | switchlist (older names such as fraudlist are still accepted). An empty level means "not listed" (a draft row).
 // - site columns: one or more handles or profile URLs separated by spaces or commas.
 //   Put ? in front of an alias that is NOT confirmed (kept in the repo, never listed or shown).
 // - rows whose name starts with # are ignored.
