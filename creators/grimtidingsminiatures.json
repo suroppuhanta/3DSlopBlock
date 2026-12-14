@@ -1,0 +1,25 @@
+{
+  "id": "grimtidingsminiatures",
+  "name": "GrimTidingsMiniatures",
+  "level": "switchlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "GrimTidingsMiniatures",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "GrimTidingsMiniatures",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-14",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "level": "switchlist"
+    }
+  ]
+}

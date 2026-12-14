@@ -123,6 +123,14 @@
         "mmf:forgebits"
       ]
     },
+    "grimtidingsminiatures": {
+      "name": "GrimTidingsMiniatures",
+      "level": "switchlist",
+      "accounts": [
+        "mmf:GrimTidingsMiniatures",
+        "cults:GrimTidingsMiniatures"
+      ]
+    },
     "haito": {
       "name": "haito",
       "level": "sloplist",
