@@ -10,7 +10,7 @@ The list is a community resource, not a verdict. Everything on it is a flag rais
 | Browser 	| Extension Store 	|
 |---	|---	|
 | Firefox 	| [Firefox Browser Add-ons](https://addons.mozilla.org/en-GB/firefox/addon/ai-filter-for-3d-models/) 	|
-| Chromium 	| Chrome Web Store (Coming Soon™) 	|
+| Chromium (Chrome/Edge/Brave/Vivaldi/Opera GX etc.)	| [Chrome Web Store](https://chromewebstore.google.com/detail/jkffjijkonipklcckilfcahiggfjcmii) 	|
 
 On first run, select the sites you want to apply the filter to, and click the extension icon to manually update the list.
 - The list itself checks for updates every hour. Updates can also be pushed manually.
@@ -80,7 +80,6 @@ The extension is currently available in Firefox. Chromium support should be arri
 The list is kept in a spreadsheet by the maintainers and published here automatically. 
 
 ## Future development
-- Extension has been submitted to the Google Chrome store, and is currently awaiting review.
 - We are validating the listed creators with a small team. We might need to scale up the report function.
 - Additional filter option for creators who use generative AI to "enhance" renders while the model is still human-made. 
 - Additional filter option for creators who use generative AI for graphics such as logos and backgrounds.
