@@ -1,0 +1,25 @@
+{
+  "id": "realmforgeworkshop",
+  "name": "realmforgeworkshop",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "RealmForgeWorkshop",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "RealmForgeWorkshop",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-14",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "level": "sloplist"
+    }
+  ]
+}

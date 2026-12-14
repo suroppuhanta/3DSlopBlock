@@ -1,0 +1,45 @@
+{
+  "id": "claycyanide",
+  "name": "ClayCyanide",
+  "level": "switchlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "ClayCyanide",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "ClayCyanideMiniatures",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "claycyanide",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "claycyanide",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "claycyanide",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "claycyanide",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-14",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "level": "switchlist"
+    }
+  ]
+}

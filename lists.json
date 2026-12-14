@@ -29,6 +29,15 @@
         "ks:armageddon-minis"
       ]
     },
+    "azurearcanafoundry": {
+      "name": "azurearcanafoundry",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:AzureArcanaFoundry",
+        "cults:AzureArcanaFoundry",
+        "ks:azurearcanafoundry"
+      ]
+    },
     "brokenswordminiatures": {
       "name": "BROKENSWORDMINIATURES",
       "level": "warnlist",
@@ -44,6 +53,18 @@
       "accounts": [
         "mmf:Brutikong",
         "patreon:KongclaveMiniatures"
+      ]
+    },
+    "claycyanide": {
+      "name": "ClayCyanide",
+      "level": "switchlist",
+      "accounts": [
+        "mmf:ClayCyanide",
+        "cults:ClayCyanideMiniatures",
+        "ks:claycyanide",
+        "ig:claycyanide",
+        "patreon:claycyanide",
+        "facebook:claycyanide"
       ]
     },
     "cosmondo": {
@@ -146,6 +167,23 @@
         "patreon:OlderMiniatures"
       ]
     },
+    "paintedornot": {
+      "name": "paintedornot",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:PaintedOrNot",
+        "cults:PaintedOrNot",
+        "ks:por-n"
+      ]
+    },
+    "realmforgeworkshop": {
+      "name": "realmforgeworkshop",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:RealmForgeWorkshop",
+        "cults:RealmForgeWorkshop"
+      ]
+    },
     "rn-estudio": {
       "name": "RN Estudio",
       "level": "switchlist",
@@ -161,6 +199,14 @@
       "level": "sloplist",
       "accounts": [
         "mmf:Thecrescentcollective"
+      ]
+    },
+    "verdigrisforge": {
+      "name": "verdigrisforge",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:VerdigrisForge",
+        "cults:VerdigrisForge"
       ]
     },
     "wildmesh": {

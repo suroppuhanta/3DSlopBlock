@@ -1,0 +1,30 @@
+{
+  "id": "azurearcanafoundry",
+  "name": "azurearcanafoundry",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "AzureArcanaFoundry",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "AzureArcanaFoundry",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "azurearcanafoundry",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-14",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "level": "sloplist"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "paintedornot",
+  "name": "paintedornot",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "PaintedOrNot",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "PaintedOrNot",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "por-n",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-14",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "level": "sloplist"
+    }
+  ]
+}
