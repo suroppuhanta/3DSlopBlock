@@ -1,0 +1,30 @@
+{
+  "id": "printfantasy",
+  "name": "printfantasy",
+  "level": "warnlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "printfantasyold",
+      "verified": true
+    },
+    {
+      "site": "mmf",
+      "handle": "printfantasy",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "print-fantasy",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-14",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "level": "warnlist"
+    }
+  ]
+}

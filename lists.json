@@ -29,6 +29,14 @@
         "ks:armageddon-minis"
       ]
     },
+    "atlanforge": {
+      "name": "atlanforge",
+      "level": "switchlist",
+      "accounts": [
+        "mmf:AtlanForge",
+        "patreon:atlanforge"
+      ]
+    },
     "azurearcanafoundry": {
       "name": "azurearcanafoundry",
       "level": "sloplist",
@@ -181,6 +189,15 @@
         "mmf:PaintedOrNot",
         "cults:PaintedOrNot",
         "ks:por-n"
+      ]
+    },
+    "printfantasy": {
+      "name": "printfantasy",
+      "level": "warnlist",
+      "accounts": [
+        "mmf:printfantasy",
+        "mmf:printfantasyold",
+        "ks:print-fantasy"
       ]
     },
     "realmforgeworkshop": {

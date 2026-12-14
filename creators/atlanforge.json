@@ -1,0 +1,25 @@
+{
+  "id": "atlanforge",
+  "name": "atlanforge",
+  "level": "switchlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "AtlanForge",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "atlanforge",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-14",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "level": "switchlist"
+    }
+  ]
+}
