@@ -58,8 +58,7 @@ More platforms are considered if demand is there.
 
 You can change how the extension behaves, or switch off any site or list, from the extension's toolbar button.
 
-The extension is not in the browser stores yet. 
-
+The extension is currently available in Firefox. Chromium support should be arriving soon. 
 ## Privacy
 
 - The extension collects nothing about you and has no accounts or tracking. The full policy is in [PRIVACY.md](PRIVACY.md).
