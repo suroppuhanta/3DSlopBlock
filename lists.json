@@ -108,6 +108,13 @@
         "facebook:eskiceminiature"
       ]
     },
+    "forgebits": {
+      "name": "forgebits",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:forgebits"
+      ]
+    },
     "haito": {
       "name": "haito",
       "level": "sloplist",
