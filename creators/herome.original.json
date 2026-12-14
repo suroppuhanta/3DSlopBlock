@@ -1,0 +1,25 @@
+{
+  "id": "herome.original",
+  "name": "herome.original",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "ig",
+      "handle": "herome.original",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "HeroMeOriginal",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-14",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "level": "sloplist"
+    }
+  ]
+}
