@@ -12,6 +12,11 @@ The list is a community resource, not a verdict. Everything on it is a flag rais
 | Firefox 	| [Firefox Browser Add-ons](https://addons.mozilla.org/en-GB/firefox/addon/ai-filter-for-3d-models/) 	|
 | Chromium 	| Chrome Web Store (Coming Soon™) 	|
 
+On first run, select the sites you want to apply the filter to, and click the extension icon to manually update the list.
+- The list itself checks for updates every hour. Updates can also be pushed manually.
+- The extension checks for new data every 15 minutes or so. List can be refreshed manually. 
+- Data and reports can take time to verify, so new reports might not appear instantaneously. 
+
 ## Why 3DSlopBlock?
 
 The maintainers of this list are 3D artists and Painters of 3D printable models. Since the advent of 3D generative AI the storefronts for 3D printable objects (like many storefronts) have seen a flood of AI-generated models, which makes it harder for human creators to be found.
