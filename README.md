@@ -2,9 +2,15 @@
 <p align="center">
 <img src="images/icon_3dfilter.png" width="256">
 </p>
+
 A community-curated list of creators who use, or are suspected of using, generative AI to make 3D models and the images that sell them. It powers the **AI Filter for 3D Models** browser extension, which warns you before you buy from, back or follow a listed creator.
 
 The list is a community resource, not a verdict. Everything on it is a flag raised by people and checked by the maintainers, and anyone can ask for a review.
+
+| Browser 	| Extension Store 	|
+|---	|---	|
+| Firefox 	| [Firefox Browser Add-ons](https://addons.mozilla.org/en-GB/firefox/addon/ai-filter-for-3d-models/) 	|
+| Chromium 	| Chrome Web Store (Coming Soon™) 	|
 
 ## Why 3DSlopBlock?
 
