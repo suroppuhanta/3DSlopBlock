@@ -123,6 +123,14 @@
         "mmf:forgebits"
       ]
     },
+    "gorgytzscalemodels": {
+      "name": "GorgytzScaleModels",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:GorgytzScaleModels",
+        "cults:Gorgytz"
+      ]
+    },
     "grimtidingsminiatures": {
       "name": "GrimTidingsMiniatures",
       "level": "switchlist",
