@@ -36,12 +36,20 @@ We think the platforms have not done enough about this. The filter aims to make 
 Where a creator has accounts on several sites, they are listed together, so the warning follows them from one site to the next.
 
 ## How a creator gets listed
+The process is as follows.
 
 1. Extension user sends in a report using the [report form](https://docs.google.com/forms/d/e/1FAIpQLSezMpU204OQTm6moTjz-HFWVKAEAqqqbQ9ulNbl4y4CEt8SzQ/viewform) (also accessible via the extension), with links to the creator's pages and what they noticed.
 2. A maintainer looks at the evidence. There are many AI tells, and experienced 3D artists are aware of these. Disclosing the specifics here would give people who want to hide AI use the means to do so. Commonly known tells are artifacts, AI watermarks, and stylistic inconsistency.
 3. If the reported evidence holds up, the creator is added at the level that fits. If it doesn't, they are not listed.
 
 The evidence people send is kept private. It is not published here. See [MODERATION.md](MODERATION.md) for the full process.
+
+### Creators flagged as `Suspected generative AI use` currently also include:
+- Creators who use generative AI to "enhance" renders while the model is human-made. 
+- Creators who use generative AI for graphics such as logos and backgrounds.
+
+### Using generative AI for these aspects of product presentation shows a clear willingness to make use of generative AI and in our opinion flags all their output as suspect. 
+
 
 ## Think a listing is wrong?
 
@@ -70,3 +78,9 @@ The extension is currently available in Firefox. Chromium support should be arri
 ## Under the hood
 
 The list is kept in a spreadsheet by the maintainers and published here automatically. 
+
+## Future development
+- Extension has been submitted to the Google Chrome store, and is currently awaiting review.
+- We are validating the listed creators with a small team. We might need to scale up the report function.
+- Additional filter option for creators who use generative AI to "enhance" renders while the model is still human-made. 
+- Additional filter option for creators who use generative AI for graphics such as logos and backgrounds.
