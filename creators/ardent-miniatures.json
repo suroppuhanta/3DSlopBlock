@@ -1,0 +1,35 @@
+{
+  "id": "ardent-miniatures",
+  "name": "ardent-miniatures",
+  "level": "warnlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "Ardent-Miniatures",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "Ardent-Miniatures",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "ardentminiatures",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "ardentminiatures",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-16",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "level": "warnlist"
+    }
+  ]
+}

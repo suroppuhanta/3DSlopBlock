@@ -20,6 +20,16 @@
         "facebook:ArcanumWorkshop"
       ]
     },
+    "ardent-miniatures": {
+      "name": "ardent-miniatures",
+      "level": "warnlist",
+      "accounts": [
+        "mmf:Ardent-Miniatures",
+        "cults:Ardent-Miniatures",
+        "ig:ardentminiatures",
+        "patreon:ardentminiatures"
+      ]
+    },
     "armageddon-minis": {
       "name": "Armageddon Minis",
       "level": "sloplist",
