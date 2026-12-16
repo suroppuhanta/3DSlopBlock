@@ -266,6 +266,13 @@
         "mmf:Thecrescentcollective"
       ]
     },
+    "vasilialter": {
+      "name": "VasiliAlter",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:VasiliAlter"
+      ]
+    },
     "verdigrisforge": {
       "name": "verdigrisforge",
       "level": "sloplist",
