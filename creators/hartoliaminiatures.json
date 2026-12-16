@@ -1,0 +1,50 @@
+{
+  "id": "hartoliaminiatures",
+  "name": "hartoliaminiatures",
+  "level": "switchlist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "hartoliaminiatures",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "Hartolia-Miniatures",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "hartolia-miniatures",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "3dfortressstudio",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "forgelibrary",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "molipon",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "Hartoliaminiatures",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-16",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "level": "switchlist"
+    }
+  ]
+}

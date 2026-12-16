@@ -147,6 +147,19 @@
         "ks:haito"
       ]
     },
+    "hartoliaminiatures": {
+      "name": "hartoliaminiatures",
+      "level": "switchlist",
+      "accounts": [
+        "mmf:hartoliaminiatures",
+        "cults:Hartolia-Miniatures",
+        "ks:3dfortressstudio",
+        "ks:forgelibrary",
+        "ks:hartolia-miniatures",
+        "ks:molipon",
+        "patreon:Hartoliaminiatures"
+      ]
+    },
     "heroesinfinitebyragingheroes": {
       "name": "heroesinfinitebyragingheroes",
       "level": "switchlist",
