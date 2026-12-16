@@ -206,6 +206,13 @@
         "patreon:OlderMiniatures"
       ]
     },
+    "orcstudio": {
+      "name": "orcstudio",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:ORCStudio"
+      ]
+    },
     "paintedornot": {
       "name": "paintedornot",
       "level": "sloplist",
@@ -240,6 +247,16 @@
         "patreon:rnestudio",
         "facebook:100063785580582",
         "twitter:RNestudio"
+      ]
+    },
+    "rs-design": {
+      "name": "RS-Design",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:RS-Design",
+        "cults:RSdesign3D",
+        "ig:rsdesign_3d",
+        "facebook:rsdesign3d"
       ]
     },
     "thecrescentcollective": {

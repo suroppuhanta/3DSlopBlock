@@ -1,0 +1,35 @@
+{
+  "id": "rs-design",
+  "name": "RS-Design",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "RS-Design",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "RSdesign3D",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "rsdesign_3d",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "rsdesign3d",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-16",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "level": "sloplist"
+    }
+  ]
+}
