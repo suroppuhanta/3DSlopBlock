@@ -1,0 +1,35 @@
+{
+  "id": "stlflix",
+  "name": "Stlflix",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "Stlflix",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "STLFLIX",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "stlflix_",
+      "verified": true
+    },
+    {
+      "site": "twitter",
+      "handle": "STLFLIX",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-16",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "level": "sloplist"
+    }
+  ]
+}
