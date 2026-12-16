@@ -1,0 +1,30 @@
+{
+  "id": "collectorsboxdesigns",
+  "name": "CollectorsBoxDesigns",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "CollectorsBoxDesigns",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "CollectorsBox",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "CollectorsBoxDesigns",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-16",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "level": "sloplist"
+    }
+  ]
+}

@@ -75,6 +75,15 @@
         "facebook:claycyanide"
       ]
     },
+    "collectorsboxdesigns": {
+      "name": "CollectorsBoxDesigns",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:CollectorsBoxDesigns",
+        "cults:CollectorsBox",
+        "patreon:CollectorsBoxDesigns"
+      ]
+    },
     "cosmondo": {
       "name": "cosmondo",
       "level": "sloplist",
