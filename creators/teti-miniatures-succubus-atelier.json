@@ -1,0 +1,40 @@
+{
+  "id": "teti-miniatures-succubus-atelier",
+  "name": "teti-miniatures-succubus-atelier",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "TETI-MINIATURES-Succubus-Atelier",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "TETI_MINIATURES",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "wyrm-hunter",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "teti_miniatures",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "100080791090008",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-18",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "level": "sloplist"
+    }
+  ]
+}

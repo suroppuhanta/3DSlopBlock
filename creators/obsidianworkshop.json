@@ -1,0 +1,25 @@
+{
+  "id": "obsidianworkshop",
+  "name": "obsidianworkshop",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "ObsidianWorkshop",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "obsidianworkshopp",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-18",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "level": "sloplist"
+    }
+  ]
+}

@@ -207,6 +207,13 @@
         "ks:miniforge3d"
       ]
     },
+    "mint3d": {
+      "name": "mint3d",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:Mint3D"
+      ]
+    },
     "monolitharts": {
       "name": "monolitharts",
       "level": "switchlist",
@@ -226,6 +233,14 @@
         "cults:My_Dungeon",
         "ks:mydungeon",
         "ig:my.dungeon"
+      ]
+    },
+    "obsidianworkshop": {
+      "name": "obsidianworkshop",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:ObsidianWorkshop",
+        "ks:obsidianworkshopp"
       ]
     },
     "olderminiatures": {
@@ -271,6 +286,19 @@
         "cults:RealmForgeWorkshop"
       ]
     },
+    "rks3d": {
+      "name": "rks3d",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:RKS3D",
+        "cults:Rks3D",
+        "ks:rks3d",
+        "ig:rks3d_",
+        "patreon:Rks3d",
+        "facebook:RKS3Dcollectibles",
+        "twitter:RKS3d"
+      ]
+    },
     "rn-estudio": {
       "name": "RN Estudio",
       "level": "switchlist",
@@ -299,6 +327,17 @@
         "cults:STLFLIX",
         "ig:stlflix_",
         "twitter:STLFLIX"
+      ]
+    },
+    "teti-miniatures-succubus-atelier": {
+      "name": "teti-miniatures-succubus-atelier",
+      "level": "sloplist",
+      "accounts": [
+        "mmf:TETI-MINIATURES-Succubus-Atelier",
+        "cults:TETI_MINIATURES",
+        "ks:wyrm-hunter",
+        "ig:teti_miniatures",
+        "facebook:100080791090008"
       ]
     },
     "thecrescentcollective": {

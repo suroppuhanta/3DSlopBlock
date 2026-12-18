@@ -1,0 +1,50 @@
+{
+  "id": "rks3d",
+  "name": "rks3d",
+  "level": "sloplist",
+  "accounts": [
+    {
+      "site": "mmf",
+      "handle": "RKS3D",
+      "verified": true
+    },
+    {
+      "site": "cults",
+      "handle": "Rks3D",
+      "verified": true
+    },
+    {
+      "site": "ks",
+      "handle": "rks3d",
+      "verified": true
+    },
+    {
+      "site": "ig",
+      "handle": "rks3d_",
+      "verified": true
+    },
+    {
+      "site": "patreon",
+      "handle": "Rks3d",
+      "verified": true
+    },
+    {
+      "site": "facebook",
+      "handle": "RKS3Dcollectibles",
+      "verified": true
+    },
+    {
+      "site": "twitter",
+      "handle": "RKS3d",
+      "verified": true
+    }
+  ],
+  "added": "2026-12-18",
+  "source": "sheet",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "level": "sloplist"
+    }
+  ]
+}
